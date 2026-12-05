@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Pratik%20Sabale&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Trader%20%7C%20AI%20%26%20Android%20Builder&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Pratik%20Sabale&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Trader%20%7C%20AI%20and%20Android%20Builder&descAlignY=58&descSize=18" width="100%"/>
 
 <p align="center">
   <a href="https://github.com/sabale-pratik">
