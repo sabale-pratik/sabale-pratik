@@ -54,6 +54,23 @@
     <ellipse class="gP" cx="1000" cy="320" rx="300" ry="220" fill="url(#pglow)"/>
     <rect width="1200" height="400" fill="url(#grid)"/>
 <g>
+  <g>
+    <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 1070 215" to="360 1070 215" dur="28s" repeatCount="indefinite"/>
+    <circle cx="1070" cy="215" r="158" fill="none" stroke="#e50914" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="3 10"/>
+    <circle cx="1228" cy="215" r="3.2" fill="#ffffff"/>
+    <circle cx="1070" cy="57" r="2.4" fill="#ffd0d4"/>
+    <circle cx="912" cy="215" r="2.6" fill="#d9c2ff"/>
+    <g transform="translate(1070 57)"><path d="M0 -7L1.2 -1.2L7 0L1.2 1.2L0 7L-1.2 1.2L-7 0L-1.2 -1.2Z" fill="#ffffff"/></g>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="360 1070 215" to="0 1070 215" dur="38s" repeatCount="indefinite"/>
+    <circle cx="1070" cy="215" r="108" fill="none" stroke="#a855f7" stroke-opacity="0.24" stroke-width="1.2" stroke-dasharray="2 9"/>
+    <circle cx="1178" cy="215" r="2.6" fill="#d9c2ff"/>
+    <circle cx="962" cy="215" r="2.2" fill="#ffffff"/>
+    <g transform="translate(1178 215)"><path d="M0 -5L0.9 -0.9L5 0L0.9 0.9L0 5L-0.9 0.9L-5 0L-0.9 -0.9Z" fill="#ffd0d4"/></g>
+  </g>
+</g>
+<g>
 <circle class="star" cx="391.4" cy="65.9" r="2.52" fill="#ffffff" opacity="0.74" style="animation-delay:2.14s;animation-duration:3.04s"/>
 <circle class="star" cx="1085.1" cy="90.4" r="1.5" fill="#ffffff" opacity="0.95" style="animation-delay:0.96s;animation-duration:3.47s"/>
 <circle class="star" cx="987.0" cy="55.5" r="1.76" fill="#ffd0d4" opacity="1.0" style="animation-delay:3.79s;animation-duration:3.53s"/>
