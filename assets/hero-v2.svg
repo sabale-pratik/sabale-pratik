@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" fill="none" role="img" aria-label="Pratik Sabale — Android and AI Developer, Market Trader, Founder of Shambhala Tech">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0a0a"/>
+      <stop offset="0.55" stop-color="#140608"/>
+      <stop offset="1" stop-color="#0a0a0a"/>
+    </linearGradient>
+    <radialGradient id="rglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e50914" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#e50914" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#a855f7" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sabale" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff2b36"/>
+      <stop offset="1" stop-color="#b00a12"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <clipPath id="round"><rect width="1200" height="400" rx="18"/></clipPath>
+    <mask id="nameMask">
+      <rect width="1200" height="400" fill="black"/>
+      <text x="56" y="214" font-family="Arial Black, Arial, sans-serif" font-size="104" font-weight="900" fill="white" letter-spacing="2">PRATIK</text>
+      <text x="56" y="312" font-family="Arial Black, Arial, sans-serif" font-size="104" font-weight="900" fill="white" letter-spacing="2">SABALE</text>
+    </mask>
+    <style><![CDATA[
+      @keyframes pulse { 0%,100%{opacity:.85;transform:scale(1)} 50%{opacity:1;transform:scale(1.07)} }
+      @keyframes pulseP { 0%,100%{opacity:.6;transform:scale(1.05)} 50%{opacity:.95;transform:scale(1)} }
+      @keyframes dot { 0%,100%{opacity:1} 50%{opacity:.3} }
+      @keyframes sweep { 0%{transform:translateX(-520px)} 55%,100%{transform:translateX(760px)} }
+      .gR{transform-box:fill-box;transform-origin:center;animation:pulse 6s ease-in-out infinite}
+      .gP{transform-box:fill-box;transform-origin:center;animation:pulseP 7s ease-in-out infinite}
+      .dot{animation:dot 1.8s ease-in-out infinite}
+      .sheen{animation:sweep 5.5s ease-in-out infinite}
+
+      @keyframes twk{0%,100%{opacity:1}50%{opacity:.45}}
+      @keyframes spk{0%,100%{opacity:.25;transform:scale(.7) rotate(0deg)}50%{opacity:1;transform:scale(1.15) rotate(45deg)}}
+      .star{animation:twk 3s ease-in-out infinite}
+      .spk{transform-box:fill-box;transform-origin:center;animation:spk 4s ease-in-out infinite}
+    ]]></style>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1200" height="400" fill="url(#bg)"/>
+    <ellipse class="gR" cx="880" cy="150" rx="340" ry="240" fill="url(#rglow)"/>
+    <ellipse class="gP" cx="1000" cy="320" rx="300" ry="220" fill="url(#pglow)"/>
+    <rect width="1200" height="400" fill="url(#grid)"/>
+<g>
+<circle class="star" cx="391.4" cy="65.9" r="2.52" fill="#ffffff" opacity="0.74" style="animation-delay:2.14s;animation-duration:3.04s"/>
+<circle class="star" cx="1085.1" cy="90.4" r="1.5" fill="#ffffff" opacity="0.95" style="animation-delay:0.96s;animation-duration:3.47s"/>
+<circle class="star" cx="987.0" cy="55.5" r="1.76" fill="#ffd0d4" opacity="1.0" style="animation-delay:3.79s;animation-duration:3.53s"/>
+<circle class="star" cx="66.7" cy="92.9" r="2.35" fill="#d9c2ff" opacity="0.78" style="animation-delay:1.68s;animation-duration:3.44s"/>
+<circle class="star" cx="373.2" cy="321.4" r="1.4" fill="#d9c2ff" opacity="0.65" style="animation-delay:2.56s;animation-duration:3.06s"/>
+<circle class="star" cx="851.1" cy="224.7" r="2.46" fill="#ffd0d4" opacity="1.0" style="animation-delay:2.13s;animation-duration:3.99s"/>
+<circle class="star" cx="701.3" cy="182.0" r="1.89" fill="#d9c2ff" opacity="1.0" style="animation-delay:2.8s;animation-duration:2.76s"/>
+<circle class="star" cx="363.5" cy="198.1" r="1.56" fill="#d9c2ff" opacity="0.61" style="animation-delay:2.44s;animation-duration:2.37s"/>
+<circle class="star" cx="503.1" cy="298.7" r="1.36" fill="#d9c2ff" opacity="0.62" style="animation-delay:0.16s;animation-duration:3.74s"/>
+<circle class="star" cx="686.5" cy="344.2" r="1.92" fill="#ffd0d4" opacity="1.0" style="animation-delay:2.38s;animation-duration:3.53s"/>
+<circle class="star" cx="89.4" cy="43.9" r="1.83" fill="#ffe9b8" opacity="1.0" style="animation-delay:0.26s;animation-duration:3.88s"/>
+<circle class="star" cx="774.2" cy="389.3" r="2.83" fill="#ffffff" opacity="0.87" style="animation-delay:1.54s;animation-duration:3.74s"/>
+<circle class="star" cx="1121.7" cy="144.5" r="2.44" fill="#ffffff" opacity="1.0" style="animation-delay:0.87s;animation-duration:2.86s"/>
+<circle class="star" cx="479.1" cy="360.1" r="2.25" fill="#ffffff" opacity="0.8" style="animation-delay:1.61s;animation-duration:2.84s"/>
+<circle class="star" cx="978.0" cy="339.8" r="1.84" fill="#ffffff" opacity="0.95" style="animation-delay:1.44s;animation-duration:4.23s"/>
+<circle class="star" cx="186.7" cy="75.7" r="1.77" fill="#ffe9b8" opacity="0.84" style="animation-delay:1.94s;animation-duration:3.55s"/>
+<circle class="star" cx="341.8" cy="63.9" r="2.31" fill="#d9c2ff" opacity="1.0" style="animation-delay:1.27s;animation-duration:2.49s"/>
+<circle class="star" cx="1133.1" cy="259.5" r="2.69" fill="#d9c2ff" opacity="0.97" style="animation-delay:3.48s;animation-duration:4.39s"/>
+<circle class="star" cx="472.6" cy="161.2" r="1.31" fill="#ffffff" opacity="0.66" style="animation-delay:0.25s;animation-duration:2.35s"/>
+<circle class="star" cx="529.7" cy="50.2" r="2.43" fill="#ffe9b8" opacity="0.76" style="animation-delay:2.27s;animation-duration:3.43s"/>
+<circle class="star" cx="734.7" cy="35.0" r="1.72" fill="#d9c2ff" opacity="0.93" style="animation-delay:2.54s;animation-duration:4.4s"/>
+<circle class="star" cx="439.2" cy="55.2" r="2.88" fill="#ffffff" opacity="1.0" style="animation-delay:1.86s;animation-duration:3.31s"/>
+<circle class="star" cx="178.6" cy="295.9" r="1.98" fill="#ffffff" opacity="0.62" style="animation-delay:2.77s;animation-duration:3.39s"/>
+<circle class="star" cx="1134.0" cy="210.9" r="1.62" fill="#ffffff" opacity="1.0" style="animation-delay:0.11s;animation-duration:3.41s"/>
+<circle class="star" cx="832.3" cy="108.3" r="2.01" fill="#d9c2ff" opacity="0.8" style="animation-delay:3.09s;animation-duration:3.42s"/>
+<circle class="star" cx="398.3" cy="93.6" r="2.8" fill="#ffd0d4" opacity="1.0" style="animation-delay:3.41s;animation-duration:4.05s"/>
+<circle class="star" cx="884.0" cy="95.1" r="2.28" fill="#ffe9b8" opacity="0.91" style="animation-delay:0.12s;animation-duration:2.26s"/>
+<circle class="star" cx="567.1" cy="82.4" r="2.44" fill="#ffe9b8" opacity="0.91" style="animation-delay:3.23s;animation-duration:3.86s"/>
+<circle class="star" cx="1138.7" cy="148.0" r="1.74" fill="#d9c2ff" opacity="0.84" style="animation-delay:0.79s;animation-duration:2.67s"/>
+<circle class="star" cx="1174.5" cy="242.3" r="1.35" fill="#ffffff" opacity="1.0" style="animation-delay:1.38s;animation-duration:3.68s"/>
+<circle class="star" cx="1085.2" cy="308.4" r="2.7" fill="#ffe9b8" opacity="0.99" style="animation-delay:0.71s;animation-duration:4.02s"/>
+<circle class="star" cx="110.7" cy="371.3" r="2.65" fill="#ffffff" opacity="0.98" style="animation-delay:2.97s;animation-duration:2.4s"/>
+<circle class="star" cx="209.3" cy="56.8" r="1.62" fill="#d9c2ff" opacity="1.0" style="animation-delay:3.23s;animation-duration:2.54s"/>
+<circle class="star" cx="1168.7" cy="260.4" r="1.98" fill="#ffffff" opacity="1.0" style="animation-delay:0.52s;animation-duration:2.23s"/>
+<circle class="star" cx="631.5" cy="366.5" r="2.13" fill="#ffe9b8" opacity="1.0" style="animation-delay:3.3s;animation-duration:2.69s"/>
+<circle class="star" cx="259.9" cy="200.4" r="1.99" fill="#ffffff" opacity="0.6" style="animation-delay:2.18s;animation-duration:4.12s"/>
+<circle class="star" cx="1085.5" cy="143.9" r="2.17" fill="#d9c2ff" opacity="1.0" style="animation-delay:3.62s;animation-duration:3.17s"/>
+<circle class="star" cx="162.8" cy="66.3" r="2.27" fill="#ffffff" opacity="1.0" style="animation-delay:3.11s;animation-duration:3.6s"/>
+<circle class="star" cx="212.1" cy="189.8" r="1.97" fill="#d9c2ff" opacity="0.64" style="animation-delay:1.3s;animation-duration:3.39s"/>
+<circle class="star" cx="579.3" cy="306.2" r="2.13" fill="#ffffff" opacity="0.6" style="animation-delay:0.77s;animation-duration:2.3s"/>
+<circle class="star" cx="609.1" cy="223.7" r="1.99" fill="#d9c2ff" opacity="0.73" style="animation-delay:1.77s;animation-duration:3.61s"/>
+<circle class="star" cx="725.7" cy="84.6" r="1.84" fill="#ffffff" opacity="1.0" style="animation-delay:3.23s;animation-duration:3.37s"/>
+<circle class="star" cx="835.9" cy="344.6" r="3.04" fill="#ffd0d4" opacity="0.86" style="animation-delay:2.24s;animation-duration:4.37s"/>
+<circle class="star" cx="170.4" cy="54.7" r="2.15" fill="#ffe9b8" opacity="0.74" style="animation-delay:0.96s;animation-duration:2.37s"/>
+<circle class="star" cx="936.2" cy="352.5" r="1.64" fill="#ffffff" opacity="1.0" style="animation-delay:2.64s;animation-duration:2.53s"/>
+<circle class="star" cx="1153.6" cy="92.3" r="3.06" fill="#ffffff" opacity="0.94" style="animation-delay:1.95s;animation-duration:4.48s"/>
+<circle class="star" cx="199.2" cy="173.7" r="1.74" fill="#ffe9b8" opacity="0.6" style="animation-delay:0.78s;animation-duration:2.93s"/>
+<circle class="star" cx="31.1" cy="220.8" r="1.67" fill="#d9c2ff" opacity="0.6" style="animation-delay:1.33s;animation-duration:3.64s"/>
+<circle class="star" cx="1145.6" cy="51.3" r="3.0" fill="#ffe9b8" opacity="0.84" style="animation-delay:3.51s;animation-duration:2.39s"/>
+<circle class="star" cx="54.9" cy="307.1" r="1.49" fill="#ffe9b8" opacity="0.6" style="animation-delay:1.69s;animation-duration:4.3s"/>
+<circle class="star" cx="488.6" cy="214.1" r="1.74" fill="#ffffff" opacity="0.62" style="animation-delay:1.31s;animation-duration:2.84s"/>
+<circle class="star" cx="511.6" cy="35.8" r="3.04" fill="#ffffff" opacity="1.0" style="animation-delay:3.21s;animation-duration:2.39s"/>
+<circle class="star" cx="86.9" cy="339.3" r="2.16" fill="#ffe9b8" opacity="0.9" style="animation-delay:2.21s;animation-duration:4.33s"/>
+<circle class="star" cx="744.1" cy="24.6" r="2.62" fill="#ffffff" opacity="1.0" style="animation-delay:3.88s;animation-duration:2.8s"/>
+<circle class="star" cx="246.9" cy="127.8" r="1.52" fill="#ffffff" opacity="0.69" style="animation-delay:1.16s;animation-duration:3.35s"/>
+<circle class="star" cx="328.3" cy="316.6" r="2.25" fill="#ffffff" opacity="0.6" style="animation-delay:0.07s;animation-duration:3.36s"/>
+<circle class="star" cx="616.9" cy="102.3" r="2.16" fill="#d9c2ff" opacity="1.0" style="animation-delay:2.6s;animation-duration:3.71s"/>
+<circle class="star" cx="996.2" cy="158.9" r="2.27" fill="#ffffff" opacity="1.0" style="animation-delay:3.93s;animation-duration:2.99s"/>
+<circle class="star" cx="487.2" cy="141.5" r="1.26" fill="#ffe9b8" opacity="0.6" style="animation-delay:0.28s;animation-duration:3.9s"/>
+<circle class="star" cx="518.0" cy="29.3" r="2.55" fill="#d9c2ff" opacity="0.93" style="animation-delay:2.02s;animation-duration:4.43s"/>
+<circle class="star" cx="294.8" cy="120.5" r="1.68" fill="#ffe9b8" opacity="0.6" style="animation-delay:1.78s;animation-duration:2.81s"/>
+<circle class="star" cx="1159.6" cy="218.1" r="1.78" fill="#ffffff" opacity="1.0" style="animation-delay:1.24s;animation-duration:3.02s"/>
+<circle class="star" cx="405.0" cy="40.2" r="1.84" fill="#ffffff" opacity="1.0" style="animation-delay:0.99s;animation-duration:3.99s"/>
+<circle class="star" cx="320.8" cy="42.5" r="2.07" fill="#ffffff" opacity="0.73" style="animation-delay:0.09s;animation-duration:2.9s"/>
+<circle class="star" cx="108.0" cy="375.7" r="2.88" fill="#d9c2ff" opacity="0.79" style="animation-delay:3.57s;animation-duration:4.0s"/>
+<circle class="star" cx="469.2" cy="133.2" r="2.23" fill="#ffffff" opacity="0.6" style="animation-delay:2.9s;animation-duration:3.68s"/>
+<circle class="star" cx="984.6" cy="282.6" r="2.28" fill="#d9c2ff" opacity="0.96" style="animation-delay:2.8s;animation-duration:3.36s"/>
+<circle class="star" cx="899.4" cy="226.3" r="2.82" fill="#ffffff" opacity="0.71" style="animation-delay:2.75s;animation-duration:4.04s"/>
+<circle class="star" cx="108.7" cy="24.1" r="2.49" fill="#ffffff" opacity="1.0" style="animation-delay:1.51s;animation-duration:3.24s"/>
+<circle class="star" cx="751.3" cy="248.5" r="2.58" fill="#d9c2ff" opacity="0.99" style="animation-delay:0.01s;animation-duration:4.03s"/>
+<g class="spk" transform="translate(690 120)" style="animation-delay:0s"><path d="M0 -6 L1.08 -1.08 L6 0 L1.08 1.08 L0 6 L-1.08 1.08 L-6 0 L-1.08 -1.08 Z" fill="#fff"/></g>
+<g class="spk" transform="translate(980 70)" style="animation-delay:1.2s"><path d="M0 -7 L1.26 -1.26 L7 0 L1.26 1.26 L0 7 L-1.26 1.26 L-7 0 L-1.26 -1.26 Z" fill="#fff"/></g>
+<g class="spk" transform="translate(1120 210)" style="animation-delay:2.1s"><path d="M0 -5 L0.8999999999999999 -0.8999999999999999 L5 0 L0.8999999999999999 0.8999999999999999 L0 5 L-0.8999999999999999 0.8999999999999999 L-5 0 L-0.8999999999999999 -0.8999999999999999 Z" fill="#fff"/></g>
+<g class="spk" transform="translate(640 330)" style="animation-delay:0.6s"><path d="M0 -5 L0.8999999999999999 -0.8999999999999999 L5 0 L0.8999999999999999 0.8999999999999999 L0 5 L-0.8999999999999999 0.8999999999999999 L-5 0 L-0.8999999999999999 -0.8999999999999999 Z" fill="#fff"/></g>
+<g class="spk" transform="translate(900 300)" style="animation-delay:1.6s"><path d="M0 -6 L1.08 -1.08 L6 0 L1.08 1.08 L0 6 L-1.08 1.08 L-6 0 L-1.08 -1.08 Z" fill="#fff"/></g>
+<g class="spk" transform="translate(1070 150)" style="animation-delay:3s"><path d="M0 -5 L0.8999999999999999 -0.8999999999999999 L5 0 L0.8999999999999999 0.8999999999999999 L0 5 L-0.8999999999999999 0.8999999999999999 L-5 0 L-0.8999999999999999 -0.8999999999999999 Z" fill="#fff"/></g>
+</g>
+
+    <!-- eyebrow -->
+    <circle class="dot" cx="62" cy="86" r="6" fill="#e50914"/>
+    <text x="80" y="92" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#e50914" letter-spacing="6">SHAMBHALA DEVELOPER SERIES · 2024–2026</text>
+
+    <!-- name -->
+    <text x="56" y="214" font-family="Arial Black, Arial, sans-serif" font-size="104" font-weight="900" fill="#f5f5f5" letter-spacing="2">PRATIK</text>
+    <text x="56" y="312" font-family="Arial Black, Arial, sans-serif" font-size="104" font-weight="900" fill="url(#sabale)" letter-spacing="2">SABALE</text>
+
+    <!-- glossy sheen sweeping across the name -->
+    <g mask="url(#nameMask)">
+      <rect class="sheen" x="0" y="0" width="240" height="400" fill="url(#sheen)" transform="skewX(-18)"/>
+    </g>
+
+    <!-- role + founder -->
+    <text x="60" y="356" font-family="Arial, sans-serif" font-size="25" fill="#dcdcdc">Android &amp; AI Developer · Market Trader</text>
+    <text x="60" y="386" font-family="Arial, sans-serif" font-size="15" fill="#8f8f8f" letter-spacing="3">FOUNDER OF SHAMBHALA TECH</text>
+
+    <!-- tag pills -->
+    <g font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1">
+      <rect x="820" y="150" width="112" height="34" rx="17" fill="#e50914"/>
+      <text x="876" y="172" fill="#fff" text-anchor="middle">TOP RATED</text>
+      <rect x="820" y="196" width="112" height="34" rx="17" fill="none" stroke="#333"/>
+      <text x="876" y="218" fill="#cfcfcf" text-anchor="middle">ANDROID</text>
+      <rect x="944" y="150" width="96" height="34" rx="17" fill="none" stroke="#333"/>
+      <text x="992" y="172" fill="#cfcfcf" text-anchor="middle">AI / ML</text>
+      <rect x="944" y="196" width="96" height="34" rx="17" fill="none" stroke="#333"/>
+      <text x="992" y="218" fill="#cfcfcf" text-anchor="middle">TRADING</text>
+    </g>
+
+    <!-- featured tag -->
+    <g transform="rotate(-3 1100 70)">
+      <rect x="1020" y="52" width="150" height="34" rx="5" fill="#e50914"/>
+      <text x="1095" y="74" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#fff" text-anchor="middle">FEATURED DEV</text>
+    </g>
+
+    <rect x="0.5" y="0.5" width="1199" height="399" rx="18" fill="none" stroke="#262626"/>
+  </g>
+</svg>

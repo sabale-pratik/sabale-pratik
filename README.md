@@ -1,5 +1,5 @@
 <a href="https://sabale-pratik.github.io/netflix-portfolio/">
-  <img src="assets/hero.svg" width="100%" alt="Pratik Sabale — Android & AI Developer and Market Trader. Founder of Shambhala Tech.">
+  <img src="assets/hero-v2.svg" width="100%" alt="Pratik Sabale — Android & AI Developer and Market Trader. Founder of Shambhala Tech.">
 </a>
 
 <p align="center">
@@ -39,7 +39,7 @@ I'm a self-taught builder from **Maharashtra, India**. I build **Android apps** 
 
 <img src="assets/title-toolkit.svg" width="100%" alt="03 Toolkit — The tools I reach for.">
 
-<img src="assets/tech-stack.svg" width="100%" alt="Production stack: Android, Kotlin, Java, Python, JavaScript, React, Node.js, FFmpeg, Linux, Git, Vercel, AI/ML, Trading">
+<img src="assets/tech-stack-v2.svg" width="100%" alt="Production stack: Android, Kotlin, Java, Python, JavaScript, React, Node.js, FFmpeg, Linux, Git, Vercel, AI/ML, Trading">
 
 <p align="center">
   <img src="https://img.shields.io/badge/Android-e50914?style=for-the-badge&labelColor=0a0a0a&logo=android&logoColor=white" alt="Android">
