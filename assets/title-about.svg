@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" role="img" aria-label="01 ABOUT — Hello — I'm Pratik.">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#140406"/><stop offset="1" stop-color="#0a0a0a"/></linearGradient></defs>
+<rect x="0" y="0" width="1200" height="96" rx="14" fill="url(#g)" stroke="#262626"/>
+<rect x="0" y="0" width="7" height="96" rx="3" fill="#e50914"/>
+<text x="34" y="64" font-family="Arial Black, Arial, sans-serif" font-size="46" fill="#e50914" font-weight="900">01</text>
+<text x="112" y="50" font-family="Arial Black, Arial, sans-serif" font-size="34" fill="#f5f5f5" font-weight="900" letter-spacing="2">ABOUT</text>
+<text x="113" y="76" font-family="Arial, sans-serif" font-size="16" fill="#8f8f8f" letter-spacing="2">Hello — I'm Pratik.</text>
+<circle cx="1160" cy="48" r="6" fill="#e50914"/>
+</svg>

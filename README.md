@@ -1,54 +1,81 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Pratik%20Sabale&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Trader%20%7C%20AI%20and%20Android%20Builder&descAlignY=58&descSize=18" width="100%"/>
+<a href="https://sabale-pratik.github.io/netflix-portfolio/">
+  <img src="assets/hero.png" width="100%" alt="Pratik Sabale — Android & AI Developer and Market Trader. Founder of Shambhala Tech.">
+</a>
 
 <p align="center">
-  <a href="https://github.com/sabale-pratik">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Pratik+%F0%9F%91%8B;%F0%9F%93%88+Stock+Market+Trader;%F0%9F%A4%96+AI+%26+Android+App+Builder;%F0%9F%9A%80+Turning+ideas+into+apps" alt="Typing SVG" />
-  </a>
+  <a href="https://sabale-pratik.github.io/netflix-portfolio/"><img src="https://img.shields.io/badge/Portfolio-sabale--pratik-e50914?style=for-the-badge&labelColor=0a0a0a&logo=githubpages&logoColor=white" alt="Portfolio website"></a>
+  <a href="https://shambhalatech.co.in"><img src="https://img.shields.io/badge/Website-shambhalatech.co.in-e50914?style=for-the-badge&labelColor=0a0a0a&logo=googlechrome&logoColor=white" alt="Shambhala Tech website"></a>
+  <a href="https://www.youtube.com/@shambhala_io"><img src="https://img.shields.io/badge/YouTube-@shambhala__io-e50914?style=for-the-badge&labelColor=0a0a0a&logo=youtube&logoColor=white" alt="YouTube channel"></a>
+  <a href="mailto:pratik@shambhalatech.co.in"><img src="https://img.shields.io/badge/Email-Contact-e50914?style=for-the-badge&labelColor=0a0a0a&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://komarev.com/ghpvc/?username=sabale-pratik&style=for-the-badge&color=e50914&labelColor=0a0a0a&label=Profile+Views" alt="Profile views">
+</p>
+
+<br>
+
+<img src="assets/title-about.svg" width="100%" alt="01 About — Hello, I'm Pratik.">
+
+I'm a self-taught builder from **Maharashtra, India**. I build **Android apps** and **AI automation tools**, run **Shambhala Tech**, and trade the Indian markets (**NSE/BSE and gold**).
+
+- 🤖 I ship Android apps and small AI tools — built and installed straight on-device.
+- ⚙️ I automate content at scale: reels, captions, SEO and cross-posting.
+- 📈 I run a disciplined demo gold-trading system with a strict 1:2 risk plan.
+- 🚀 I take an idea from the first call to a live product — **solo, end to end**.
+
+<br>
+
+<img src="assets/title-selected.svg" width="100%" alt="02 Selected work — Products, not practice.">
+
+| Project | What it is |
+| --- | --- |
+| **[Shambhala Tech](https://shambhalatech.co.in)** | My consultancy platform — services, partner network and an AI brief builder. |
+| **[Netflix-style Portfolio](https://sabale-pratik.github.io/netflix-portfolio/)** | A cinematic developer portfolio with a custom cursor, 3D tilt and motion. |
+| **[Reactive Portfolio](https://sabale-pratik.github.io/reacts-portfolio/)** | A smoky hero with a 3D character that follows your cursor. |
+| **[Shambhala ERP](https://github.com/sabale-pratik/shambhala-erp)** | A branded ERPNext build with a one-tap local launcher. |
+| **[Reel Creator](https://github.com/sabale-pratik/shambhala-reel-creator)** | A reel maker with FFmpeg previews and safe multi-platform publishing. |
+
+<br>
+
+<img src="assets/title-toolkit.svg" width="100%" alt="03 Toolkit — The tools I reach for.">
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Android-e50914?style=for-the-badge&labelColor=0a0a0a&logo=android&logoColor=white" alt="Android">
+  <img src="https://img.shields.io/badge/Kotlin-e50914?style=for-the-badge&labelColor=0a0a0a&logo=kotlin&logoColor=white" alt="Kotlin">
+  <img src="https://img.shields.io/badge/Java-e50914?style=for-the-badge&labelColor=0a0a0a&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Python-e50914?style=for-the-badge&labelColor=0a0a0a&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/JavaScript-e50914?style=for-the-badge&labelColor=0a0a0a&logo=javascript&logoColor=white" alt="JavaScript">
+  <img src="https://img.shields.io/badge/React-e50914?style=for-the-badge&labelColor=0a0a0a&logo=react&logoColor=white" alt="React">
+  <img src="https://img.shields.io/badge/Node.js-e50914?style=for-the-badge&labelColor=0a0a0a&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/FFmpeg-e50914?style=for-the-badge&labelColor=0a0a0a&logo=ffmpeg&logoColor=white" alt="FFmpeg">
+  <img src="https://img.shields.io/badge/Linux-e50914?style=for-the-badge&labelColor=0a0a0a&logo=linux&logoColor=white" alt="Linux">
+  <img src="https://img.shields.io/badge/Git-e50914?style=for-the-badge&labelColor=0a0a0a&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/Vercel-e50914?style=for-the-badge&labelColor=0a0a0a&logo=vercel&logoColor=white" alt="Vercel">
+</p>
+
+<br>
+
+<img src="assets/title-commit.svg" width="100%" alt="04 Commit log — A year of building.">
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sabale-pratik&bg_color=0a0a0a&color=f5f5f5&line=e50914&point=f5f5f5&area=true&area_color=e50914&hide_border=true&title_color=e50914" width="100%" alt="GitHub activity graph">
 </p>
 
 <p align="center">
-  <a href="https://www.shambhalatech.co.in"><img src="https://img.shields.io/badge/Website-shambhalatech.co.in-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-  <a href="https://www.instagram.com/red__shark_9825"><img src="https://img.shields.io/badge/Instagram-red__shark__9825-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-  <a href="mailto:pratik101sabale@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <img src="https://komarev.com/ghpvc/?username=sabale-pratik&style=for-the-badge&color=blueviolet&label=Profile+Views"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sabale-pratik&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=e50914&icon_color=e50914&text_color=f5f5f5&ring_color=e50914" alt="GitHub stats">
+  <img height="165" src="https://streak-stats.demolab.com?user=sabale-pratik&hide_border=true&background=0a0a0a&ring=e50914&fire=e50914&currStreakLabel=e50914&sideLabels=f5f5f5&dates=8f8f8f&currStreakNum=f5f5f5&sideNums=f5f5f5&stroke=262626" alt="GitHub streak">
+</p>
+<p align="center">
+  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sabale-pratik&layout=compact&hide_border=true&bg_color=0a0a0a&title_color=e50914&text_color=f5f5f5" alt="Top languages">
 </p>
 
-## 🧑‍💻 About Me
+<br>
 
-- 📈 Trading the Indian stock market (NSE/BSE)
-- 🤖 Building Android apps and AI tools
-- 🛠️ Founder of **[Shambhala Tech](https://www.shambhalatech.co.in)**
-- 🌱 Always learning something new
-- 📍 Maharashtra, India
-
-## 🛠️ Tech Stack
+<img src="assets/title-connect.svg" width="100%" alt="05 Connect — Let's build something.">
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,python,js,html,css,react,nodejs,git,github,vercel,linux&perline=7" />
+  <a href="https://sabale-pratik.github.io/netflix-portfolio/"><img src="https://img.shields.io/badge/Portfolio-sabale--pratik-e50914?style=for-the-badge&labelColor=0a0a0a&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <a href="https://shambhalatech.co.in"><img src="https://img.shields.io/badge/Website-shambhalatech.co.in-e50914?style=for-the-badge&labelColor=0a0a0a&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://www.youtube.com/@shambhala_io"><img src="https://img.shields.io/badge/YouTube-@shambhala__io-e50914?style=for-the-badge&labelColor=0a0a0a&logo=youtube&logoColor=white" alt="YouTube"></a>
+  <a href="mailto:pratik@shambhalatech.co.in"><img src="https://img.shields.io/badge/Email-Contact-e50914?style=for-the-badge&labelColor=0a0a0a&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sabale-pratik&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sabale-pratik&theme=tokyonight" />
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sabale-pratik&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sabale-pratik&theme=tokyonight&hide_border=true" />
-</p>
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sabale-pratik/sabale-pratik/output/github-snake-dark.svg" />
-    <img alt="snake" src="https://raw.githubusercontent.com/sabale-pratik/sabale-pratik/output/github-snake.svg" />
-  </picture>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
+<p align="center"><sub>Shambhala Developer Series · Season 2026 · Streaming worldwide · Maharashtra, IN</sub></p>
