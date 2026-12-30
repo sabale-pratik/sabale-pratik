@@ -59,6 +59,10 @@ I'm a self-taught builder from **Maharashtra, India**. I build **Android apps** 
 <img src="assets/title-commit.svg" width="100%" alt="04 Commit log — A year of building.">
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/sabale-pratik/sabale-pratik/output/snake-dark.svg" width="100%" alt="GitHub contribution snake">
+</p>
+
+<p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=sabale-pratik&bg_color=0a0a0a&color=f5f5f5&line=e50914&point=f5f5f5&area=true&area_color=e50914&hide_border=true&title_color=e50914" width="100%" alt="GitHub activity graph">
 </p>
 
