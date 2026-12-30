@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-label="Pratik Sabale — Shambhala Developer Series, Season 2026, Streaming worldwide, Maharashtra IN">
+<defs>
+<linearGradient id="fg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#140608"/><stop offset="0.5" stop-color="#0a0a0a"/><stop offset="1" stop-color="#140608"/></linearGradient>
+<linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e50914" stop-opacity="0"/><stop offset="0.5" stop-color="#e50914"/><stop offset="1" stop-color="#e50914" stop-opacity="0"/></linearGradient>
+<clipPath id="r"><rect width="1200" height="110" rx="16"/></clipPath>
+<style><![CDATA[@keyframes d{0%,100%{opacity:1}50%{opacity:.3}} .d{animation:d 1.8s ease-in-out infinite}]]></style>
+</defs>
+<g clip-path="url(#r)">
+<rect width="1200" height="110" fill="url(#fg)"/>
+<rect x="300" y="26" width="600" height="2" fill="url(#ln)"/>
+<text x="600" y="60" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="30" font-weight="900" letter-spacing="4" fill="#f5f5f5">PRATIK <tspan fill="#e50914">SABALE</tspan></text>
+<text x="600" y="86" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" letter-spacing="3" fill="#8f8f8f">SHAMBHALA DEVELOPER SERIES · SEASON 2026 · STREAMING WORLDWIDE · MAHARASHTRA, IN</text>
+<circle class="d" cx="560" cy="55" r="4" fill="#e50914"/>
+<circle class="d" cx="640" cy="55" r="4" fill="#e50914"/>
+<rect x="0.5" y="0.5" width="1199" height="109" rx="16" fill="none" stroke="#262626"/>
+</g></svg>
